@@ -1,0 +1,430 @@
+/* =====================================================
+   ADMIN PRODUCT FORM PAGE
+===================================================== */
+
+.admin-form-page {
+  min-height: 80vh;
+  padding: 40px 24px 100px;
+  background: #ffffff;
+  color: #111111;
+}
+
+.admin-form-container {
+  width: min(960px, 100%);
+  margin: 0 auto;
+}
+
+/* =====================================================
+   HEADER & NAVIGATION
+===================================================== */
+
+.admin-form-back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #666666;
+  font-size: 13px;
+  font-weight: 500;
+  text-decoration: none;
+  margin-bottom: 24px;
+  transition: color 140ms ease;
+}
+
+.admin-form-back-link:hover {
+  color: #111111;
+}
+
+.admin-form-header {
+  padding-bottom: 28px;
+  margin-bottom: 32px;
+  border-bottom: 1px solid #e8e8e8;
+}
+
+.admin-form-eyebrow {
+  margin: 0 0 10px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  color: #707070;
+  text-transform: uppercase;
+}
+
+.admin-form-header h1 {
+  margin: 0;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(30px, 3.5vw, 38px);
+  font-weight: 500;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+
+.admin-form-description {
+  margin: 10px 0 0;
+  color: #707070;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+/* =====================================================
+   FORM LAYOUT & SECTIONS
+===================================================== */
+
+.admin-form {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.admin-form-section {
+  background: #ffffff;
+  border: 1px solid #e8e8e8;
+  border-radius: 12px;
+  padding: 28px 32px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.02);
+}
+
+.admin-form-section-header {
+  margin-bottom: 24px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.admin-form-section-header h2 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: #111111;
+}
+
+.admin-form-section-header p {
+  margin: 6px 0 0;
+  font-size: 13px;
+  color: #707070;
+}
+
+/* Form Grids */
+
+.admin-form-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.admin-form-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.admin-form-field-full {
+  grid-column: 1 / -1;
+}
+
+/* Form Controls */
+
+.admin-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.admin-form-group label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #222222;
+}
+
+.admin-form-group label span.required {
+  color: #c92a2a;
+  margin-left: 3px;
+}
+
+.admin-form-input,
+.admin-form-select,
+.admin-form-textarea {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1px solid #dcdcdc;
+  border-radius: 8px;
+  font-size: 14px;
+  font-family: inherit;
+  background: #ffffff;
+  color: #111111;
+  outline: none;
+  transition: border-color 160ms ease, box-shadow 160ms ease;
+  box-sizing: border-box;
+}
+
+.admin-form-input:focus,
+.admin-form-select:focus,
+.admin-form-textarea:focus {
+  border-color: #111111;
+  box-shadow: 0 0 0 1px #111111;
+}
+
+.admin-form-input.has-error,
+.admin-form-select.has-error,
+.admin-form-textarea.has-error {
+  border-color: #e03131;
+  background: #fffafa;
+}
+
+.admin-form-textarea {
+  min-height: 110px;
+  resize: vertical;
+  line-height: 1.5;
+}
+
+.admin-field-error {
+  font-size: 12px;
+  color: #c92a2a;
+  margin: 2px 0 0;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.admin-field-hint {
+  font-size: 12px;
+  color: #888888;
+  margin: 2px 0 0;
+}
+
+/* =====================================================
+   IMAGE MANAGEMENT SECTION
+===================================================== */
+
+.admin-image-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.admin-image-item {
+  display: grid;
+  grid-template-columns: 64px minmax(0, 1fr) 110px 110px 42px;
+  gap: 16px;
+  align-items: center;
+  padding: 14px 18px;
+  background: #fafaf9;
+  border: 1px solid #e8e8e8;
+  border-radius: 10px;
+  transition: border-color 140ms ease, background 140ms ease;
+}
+
+.admin-image-item.is-primary {
+  border-color: #111111;
+  background: #ffffff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.admin-image-preview {
+  width: 64px;
+  height: 64px;
+  border-radius: 6px;
+  object-fit: cover;
+  background: #eeeeee;
+  border: 1px solid #dddddd;
+}
+
+.admin-image-preview-placeholder {
+  width: 64px;
+  height: 64px;
+  border-radius: 6px;
+  background: #e8e8e6;
+  color: #888888;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  font-weight: 500;
+  text-align: center;
+  padding: 4px;
+  box-sizing: border-box;
+}
+
+.admin-primary-radio-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  white-space: nowrap;
+  user-select: none;
+}
+
+.admin-primary-radio-label input[type="radio"] {
+  accent-color: #111111;
+  cursor: pointer;
+}
+
+.admin-btn-remove-image {
+  width: 38px;
+  height: 38px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #ffd8d8;
+  background: #fffafa;
+  color: #c92a2a;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 140ms ease;
+}
+
+.admin-btn-remove-image:hover:not(:disabled) {
+  background: #ffe3e3;
+  border-color: #ffc9c9;
+}
+
+.admin-btn-remove-image:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+.admin-btn-add-image {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 18px;
+  border: 1px dashed #bbbbbb;
+  background: #fafaf9;
+  color: #222222;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 160ms ease;
+  width: fit-content;
+}
+
+.admin-btn-add-image:hover {
+  background: #f0f0ee;
+  border-color: #111111;
+}
+
+/* =====================================================
+   GLOBAL FORM ERROR BANNER
+===================================================== */
+
+.admin-form-alert {
+  padding: 16px 20px;
+  border-radius: 10px;
+  font-size: 14px;
+  line-height: 1.5;
+  margin-bottom: 24px;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.admin-form-alert.error {
+  background: #fff5f5;
+  border: 1px solid #ffc9c9;
+  color: #c92a2a;
+}
+
+/* =====================================================
+   ACTION FOOTER
+===================================================== */
+
+.admin-form-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 14px;
+  padding-top: 24px;
+  border-top: 1px solid #e8e8e8;
+  margin-top: 10px;
+}
+
+.admin-btn-cancel {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0 24px;
+  background: #ffffff;
+  color: #333333;
+  border: 1px solid #dcdcdc;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 160ms ease;
+}
+
+.admin-btn-cancel:hover:not(:disabled) {
+  background: #f5f5f5;
+  border-color: #cccccc;
+}
+
+.admin-btn-submit {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 0 28px;
+  background: #111111;
+  color: #ffffff;
+  border: 1px solid #111111;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 180ms ease, transform 180ms ease;
+}
+
+.admin-btn-submit:hover:not(:disabled) {
+  background: #2b2b2b;
+  transform: translateY(-1px);
+}
+
+.admin-btn-submit:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* =====================================================
+   RESPONSIVENESS
+===================================================== */
+
+@media (max-width: 768px) {
+  .admin-form-page {
+    padding: 24px 16px 60px;
+  }
+
+  .admin-form-section {
+    padding: 20px 18px;
+  }
+
+  .admin-form-grid-2,
+  .admin-form-grid-3 {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-image-item {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .admin-image-preview,
+  .admin-image-preview-placeholder {
+    width: 100%;
+    height: 140px;
+  }
+
+  .admin-form-actions {
+    flex-direction: column-reverse;
+  }
+
+  .admin-btn-cancel,
+  .admin-btn-submit {
+    width: 100%;
+  }
+}

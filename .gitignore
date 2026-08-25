@@ -1,0 +1,51 @@
+# ==============================
+# Environment / Secrets
+# ==============================
+.env
+.env.*
+!.env.example
+
+# Spring Boot
+**/application-local.properties
+**/application-prod.properties
+
+# ==============================
+# Java / Maven
+# ==============================
+**/target/
+**/.mvn/timing.properties
+
+# ==============================
+# Node / React
+# ==============================
+**/node_modules/
+**/dist/
+**/.vite/
+
+# ==============================
+# IDE
+# ==============================
+.idea/
+.vscode/
+*.iml
+.classpath
+.project
+.settings/
+
+# ==============================
+# OS
+# ==============================
+.DS_Store
+Thumbs.db
+
+# ==============================
+# Logs
+# ==============================
+*.log
+logs/
+
+# ==============================
+# Build / temporary files
+# ==============================
+*.tmp
+*.temp
